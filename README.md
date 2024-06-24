@@ -12,7 +12,7 @@ There are two primary ways to utilize the `Calculator` module:
  - **Clone the Repository:**
 
       ```bash
-      git clone [https://github.com/your-username/calculator.git](https://github.com/your-username/calculator.git)
+      git clone https://github.com/TuringCollegeSubmissions/isamue-DS.v3.1.2.5
       cd calculator
       ```
 
