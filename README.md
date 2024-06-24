@@ -1,6 +1,6 @@
 # Calculator Module
 
-This README file introduces the `Calculator.py` module, offering a versatile calculator class with essential arithmetic operations, memory functionality (for future updates), and nth root calculation capabilities.
+This README file introduces the `Calculator.py` module, offering a versatile calculator class with essential arithmetic operations, memory functionality , and nth root calculation capabilities.
 
 ## Installation and Usage
 
@@ -78,6 +78,11 @@ There are two primary ways to utilize the `Calculator` module:
    ```python
    calculator.reset_memory()
    ```
-
+## Unit Tests
+To ensure the correctness of the Calculator class, we’ve written unit tests. These tests cover various scenarios and verify that the methods behave as expected.
+Run the tests using the following command:
+   ```python
+   python -m unittest discover
+   ```
 
 
