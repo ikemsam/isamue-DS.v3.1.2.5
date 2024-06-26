@@ -3,33 +3,37 @@ class Calculator:
         # Initialize memory to 0
         self.memory: float = 0
 
-    def add(self, a: float, b: float) -> float:
-        """Add two numbers."""
-        return a + b
+    def add(self, a: float) -> float:
+        """Add a number to the memory."""
+        self.memory += a
+        return self.memory
 
-    def subtract(self, a: float, b: float) -> float:
-        """Subtract b from a."""
-        return a - b
+    def subtract(self, a: float) -> float:
+        """Subtract a number from the memory."""
+        self.memory -= a
+        return self.memory
 
-    def multiply(self, a: float, b: float) -> float:
-        """Multiply two numbers."""
-        return a * b
+    def multiply(self, a: float) -> float:
+        """Multiply the memory by a number."""
+        self.memory *= a
+        return self.memory
 
-    def divide(self, a: float, b: float) -> float:
-        """Divide a by b."""
-        if b != 0:
-            return a / b
+    def divide(self, a: float) -> float:
+        """Divide the memory by a number."""
+        if a != 0:
+            self.memory /= a
+            return self.memory
         else:
-            raise ValueError("Cannot divideby zero.")
+            raise ValueError("Cannot divide by zero.")
 
-    def nth_root(self, base: float, n: float) -> float:
-        """Calculate the nth root of a number."""
-        if base >= 0:
-            return base ** (1 / n)
+    def nth_root(self, n: float) -> float:
+        """Calculate the nth root of the memory."""
+        if self.memory >= 0:
+            self.memory = self.memory ** (1 / n)
+            return self.memory
         else:
-            raise ValueError("Base must be non-egative.")
+            raise ValueError("Memory must be non-negative.")
 
     def reset_memory(self) -> None:
         """Reset the memory value to 0."""
         self.memory = 0
-
