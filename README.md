@@ -35,36 +35,36 @@ There are two primary ways to utilize the `Calculator` module:
    ```
    3. The Calculator class allows you to calculate the nth root of a number:
    ```python
-   result = calculator.nth_root(8, 3)  # Returns approximately 2.0 (cube root of 8)
+   result = calculator.nth_root(3)  # Returns approximately 2.0 (Should 8 be added)
    ```
    4. The Calculator class supports the following fundamental arithmetic operations:
  - **Addition:**
 
    ```python
-   result = calculator.add(3, 5)  # Returns 8
+   result = calculator.add(3)  # Returns 3
    ```
 
  - **Subtraction:**
 
    ```python
-   result = calculator.subtract(10, 4)  # Returns 6
+   result = calculator.subtract(4)  # Returns (-1 should 3 be added)
    ```
 
  - **Multiplication:**
 
    ```python
-   result = calculator.multiply(2, 3)  # Returns 6
+   result = calculator.multiply(2)  # Returns 6 should 3 be added
    ```
 
  - **Division:**
 
    ```python
-   result = calculator.divide(10, 2)  # Returns 5
+   result = calculator.divide(2)  # Returns 5 should 10 be added
    ```
 
    4. The Calculator class allows you to calculate the nth root of a number:
    ```python
-   result = calculator.nth_root(8, 3)  # Returns approximately 2.0 (cube root of 8)
+   result = calculator.nth_root(3)  # Returns approximately 2.0 (cube root of 8 ,assuming 8 was added)
    ```
   5. The calculator includes memory functionality:
 
